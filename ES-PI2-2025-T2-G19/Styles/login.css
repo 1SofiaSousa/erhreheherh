@@ -1,0 +1,94 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f1eded; 
+  display: flex;
+  justify-content: flex-end; /* joga tudo para direita */
+  align-items: center;
+  height: 100vh; /* ocupa tela inteira */
+}
+
+#superbar {
+  background: rgb(231, 231, 230);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+  height: 50px;
+  display: flex;
+  align-items: center;
+  padding-left: 20px;
+  color: white;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+}
+
+/* Container principal do formulário -  */
+#wrapper {
+  background: #fff;
+  padding: 100px 70px;
+  border-radius: 8px;
+  box-shadow: 0px 4px 12px rgba(23, 170, 255, 0.1); 
+  max-width: 400px;
+  width: 100%;
+  margin-right: 300px; 
+  text-align: right;
+}
+
+/* Título e subtítulo */
+#header h1 {
+  text-align: left;
+  margin: 0 0 10px 0;
+  font-size: 22px;
+  color: #333;
+}
+
+#header p {
+  text-align: left;
+  margin: 0 0 30px 0;
+  font-size: 14px;
+  color: #666;
+}
+
+/* Estilo do formulário */
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.form label {
+  font-size: 14px;
+  font-weight: bold;
+  color: #000000;
+  text-align: left;
+}
+
+.form input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+}
+
+/* focus, aqui o usúario ao clicar no input irá ficar azul */
+.form input:focus {
+  border-color: #f01010; 
+}
+
+/* Botão de ação */
+.form button {
+  margin-top: 15px;
+  padding: 12px;
+  background: #117528;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.form button:hover {
+  background: #093112;
+}
